@@ -1,0 +1,65 @@
+{
+  "_format": "hh3-artifact-1",
+  "contractName": "DocumentVerifier",
+  "sourceName": "contracts/DocumentVerifier.sol",
+  "abi": [
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "bytes32",
+          "name": "hash",
+          "type": "bytes32"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "issuer",
+          "type": "address"
+        }
+      ],
+      "name": "DocumentAdded",
+      "type": "event"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "",
+          "type": "bytes32"
+        }
+      ],
+      "name": "documents",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "_hash",
+          "type": "bytes32"
+        }
+      ],
+      "name": "verifyDocument",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x6080604052348015600e575f5ffd5b506101678061001c5f395ff3fe608060405234801561000f575f5ffd5b5060043610610034575f3560e01c80632b2805db14610038578063fe35089f14610069575b5f5ffd5b61005761004636600461011a565b5f6020819052908152604090205481565b60405190815260200160405180910390f35b61007c61007736600461011a565b61007e565b005b5f81815260208190526040902054156100dd5760405162461bcd60e51b815260206004820152601960248201527f446f63756d656e7420616c726561647920766572696669656400000000000000604482015260640160405180910390fd5b5f8181526020819052604080822042905551339183917fdbfa39e1690eb55308046a0453096b664b994ffbbd01e9a81be622d3ce8d81669190a350565b5f6020828403121561012a575f5ffd5b503591905056fea26469706673582212200eccebabd996934dec40377f4a54c1d81ba9066c21ce4906dc68e89e380e425064736f6c634300081c0033",
+  "deployedBytecode": "0x608060405234801561000f575f5ffd5b5060043610610034575f3560e01c80632b2805db14610038578063fe35089f14610069575b5f5ffd5b61005761004636600461011a565b5f6020819052908152604090205481565b60405190815260200160405180910390f35b61007c61007736600461011a565b61007e565b005b5f81815260208190526040902054156100dd5760405162461bcd60e51b815260206004820152601960248201527f446f63756d656e7420616c726561647920766572696669656400000000000000604482015260640160405180910390fd5b5f8181526020819052604080822042905551339183917fdbfa39e1690eb55308046a0453096b664b994ffbbd01e9a81be622d3ce8d81669190a350565b5f6020828403121561012a575f5ffd5b503591905056fea26469706673582212200eccebabd996934dec40377f4a54c1d81ba9066c21ce4906dc68e89e380e425064736f6c634300081c0033",
+  "linkReferences": {},
+  "deployedLinkReferences": {},
+  "immutableReferences": {},
+  "inputSourceName": "project/contracts/DocumentVerifier.sol",
+  "buildInfoId": "solc-0_8_28-c99dcefde592c327c45e31ff24c98ee4db2d5a86"
+}

@@ -1,0 +1,39 @@
+{
+  "_format": "hh3-sol-build-info-1",
+  "id": "solc-0_8_28-c99dcefde592c327c45e31ff24c98ee4db2d5a86",
+  "solcVersion": "0.8.28",
+  "solcLongVersion": "0.8.28+commit.7893614a",
+  "userSourceNameMap": {
+    "contracts/DocumentVerifier.sol": "project/contracts/DocumentVerifier.sol"
+  },
+  "input": {
+    "language": "Solidity",
+    "settings": {
+      "evmVersion": "cancun",
+      "optimizer": {
+        "enabled": true,
+        "runs": 200
+      },
+      "outputSelection": {
+        "*": {
+          "": [
+            "ast"
+          ],
+          "*": [
+            "abi",
+            "evm.bytecode",
+            "evm.deployedBytecode",
+            "evm.methodIdentifiers",
+            "metadata"
+          ]
+        }
+      },
+      "remappings": []
+    },
+    "sources": {
+      "project/contracts/DocumentVerifier.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.24;\r\n\r\ncontract DocumentVerifier {\r\n    // 1. Storage: Maps a Hash (bytes32) to a Timestamp (uint256)\r\n    mapping(bytes32 => uint256) public documents;\r\n\r\n    // 2. Event: Notifies the frontend when a document is added\r\n    event DocumentAdded(bytes32 indexed hash, address indexed issuer);\r\n\r\n    // 3. Main Function\r\n    function verifyDocument(bytes32 _hash) external {\r\n        // Check if it already exists\r\n        require(documents[_hash] == 0, \"Document already verified\");\r\n        \r\n        // Save timestamp\r\n        documents[_hash] = block.timestamp;\r\n        \r\n        // Emit event\r\n        emit DocumentAdded(_hash, msg.sender);\r\n    }\r\n}"
+      }
+    }
+  }
+}
